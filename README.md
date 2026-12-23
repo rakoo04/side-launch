@@ -1,8 +1,10 @@
 # side-launch
 
-side-launch is a Claude Code skill for people with finished side projects that turns one into a small open-source launch: a checked repo, a short video and ready-to-post text.
+**Your finished app is still in the drawer. Let's get it out.** Point Claude Code at it and get the launch made: a page that explains it, a short video and posts you can paste.
 
-![side-launch checks a project, then makes one repo, one video and one page of posts](preview.png)
+![The side-launch film: a small clay app waits in a dusty drawer with its suitcase packed, then gets its page, video and posts and climbs out](launch.gif)
+
+Claude used this skill for its own launch: the film above, this page and [these posts](example/posts.md).
 
 ## Try it
 
@@ -10,39 +12,35 @@ side-launch is a Claude Code skill for people with finished side projects that t
 git clone https://github.com/rakoo04/side-launch ~/.claude/skills/side-launch
 ```
 
-Open your project in Claude Code and say `open source this project with side-launch`.
+Open your finished project in Claude Code and say:
 
-You need Python 3.9 or newer. `gitleaks` makes the secret check stronger, `ffmpeg` is for video, and `gh` is for publishing and results.
+> open source this project with side-launch
 
-## What it does
+## What you get
 
-- **Decides** if the project should be public at all: go, change first, or keep private
-- **Checks** for keys, home-folder paths, emails, your private words, licences and brand names
-- **Writes** the name, description, topics and README in words people search for
-- **Makes** one 15-20 second video from real footage, tall and wide
-- **Drafts** posts for X, YouTube Shorts and Instagram, with an upload checklist
-- **Logs** visitors, stars and followers on day 2 and day 14
+| You get | What it is |
+|---|---|
+| **A page people understand** | A clean copy of your project with a name, a description and a README that say what it does |
+| **A short video** | 15-20 seconds of your project really working, in tall and wide. Want a clay film like the one above? Its [source is here](example/drawer-film) to build on, and needs Blender |
+| **Posts you can paste** | For X, YouTube Shorts and Instagram, with an upload checklist |
+| **A safety check first** | Looks for leaked keys, private paths, emails and other people's brands. It tells you if the project should stay private |
 
-## Does it publish anything by itself?
+Use it for a small app, a script that saves you time, a browser extension, or a Claude skill you made for yourself.
 
-No. It prepares everything, lists each public step and waits for your yes.
+## Does it post anything by itself?
 
-## Will it get me stars?
+No. It prepares everything, shows you the list and waits for your yes.
 
-Nobody can promise that. It removes the usual reasons a small project is ignored, then tells you what happened.
+## Will it get me users?
+
+Nobody can promise that. It gets a finished project out of its folder and ready to show people. On day 2 and day 14 it shows you who came and from where.
 
 ## Good to know
 
-- Tested on two projects by its maker: a small Android app and this skill. A clean scan is not proof that a project is safe.
-- The check runs on your computer. The script sends nothing.
-- You can use the check alone: `python3 scripts/preflight.py path/to/project`
-
-## Compared with
+- You need Claude Code and Python 3.9 or newer. `ffmpeg` is for the video, and `gh` is for publishing. `gitleaks` makes the safety check stronger.
+- So far it has been tried on two projects: a small Android app and this skill. A clean check is not proof that a project is safe.
+- You can run only the check, on your own computer: `python3 scripts/preflight.py path/to/project`
 
 For a full launch campaign, use [oss-launch](https://github.com/samber/developer-relations-skills). For a deep release audit, use [open-sourcing](https://github.com/trailofbits/skills). Both, and [repo-launch-video](https://github.com/iart-ai/motion-skills), shaped the ideas here.
 
-## Licence
-
-MIT. Directed by [Rakoo Vibe](https://x.com/meghwal11), built mostly by Claude Code.
-
-The article in the preview image is "Purr" from Wikipedia, CC BY-SA 4.0.
+MIT licence. Directed by [Rakoo Vibe](https://x.com/meghwal11), built mostly by Claude Code.
